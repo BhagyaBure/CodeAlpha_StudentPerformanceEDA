@@ -36,6 +36,8 @@ The goal of this Exploratory Data Analysis (EDA) is to examine how different var
    git clone https://github.com/BhagyaBure/CodeAlpha_StudentPerformanceEDA.git
    ```
 2. Open `EDA.ipynb` in Jupyter Notebook or Google Colab and run all cells.
+
+
 3.Open VS Code and go to Terminal → New Terminal.
 
 Step 1: Check whether Jupyter is running
